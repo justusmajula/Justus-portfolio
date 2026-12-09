@@ -297,6 +297,8 @@
         #section-projects.animate-tab-slide .project-card:nth-child(4) { animation-delay: 0.32s; }
         #section-projects.animate-tab-slide .project-card:nth-child(5) { animation-delay: 0.41s; }
         #section-projects.animate-tab-slide .project-card:nth-child(6) { animation-delay: 0.50s; }
+        #section-projects.animate-tab-slide .project-card:nth-child(7) { animation-delay: 0.59s; }
+        #section-projects.animate-tab-slide .project-card:nth-child(8) { animation-delay: 0.68s; }
 
         /* Light Mode Styles */
         body.light-mode {
@@ -1079,24 +1081,24 @@
                     </div>
                 </div>
 
-                <!-- Project 2 -->
-                <div class="project-card bg-gradient-to-br from-slate-900 to-[#0e1628] border border-slate-800 rounded-2xl p-6 card-glow flex flex-col justify-between" data-project-id="proj-2" data-project-title="Mwanga Tower Installation">
+                <!-- Project 5 -->
+                <div class="project-card bg-gradient-to-br from-slate-900 to-[#0e1628] border border-slate-800 rounded-2xl p-6 card-glow flex flex-col justify-between" data-project-id="proj-5" data-project-title="Marine Vessel Auxiliary & Overhaul">
                     <div>
                         <div class="flex justify-between items-start mb-3">
-                            <span class="text-xs font-bold text-indigo-300 bg-indigo-500/15 px-3 py-1 rounded-full border border-indigo-500/30">Commercial High-Rise</span>
-                            <i class="fa-solid fa-building text-indigo-400 text-xl project-icon-float"></i>
+                            <span class="text-xs font-bold text-amber-300 bg-amber-500/15 px-3 py-1 rounded-full border border-amber-500/30">Marine Propulsion &amp; Auxiliary</span>
+                            <i class="fa-solid fa-ship text-amber-400 text-xl project-icon-float"></i>
                         </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Mwanga Tower Installation</h3>
-                        <p class="text-xs text-slate-400 mb-4"><i class="fa-solid fa-location-dot me-1 text-indigo-400"></i> Mwanga Tower Commercial Complex, Dar es Salaam</p>
+                        <h3 class="text-xl font-bold text-white mb-2">Marine Vessel Auxiliary &amp; Overhaul</h3>
+                        <p class="text-xs text-slate-400 mb-4"><i class="fa-solid fa-location-dot me-1 text-amber-400"></i> Dar es Salaam &amp; Zanzibar Maritime Operations</p>
                         <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Installed high-capacity Cummins backup generator systems and integrated heavy-duty Automatic Transfer Switch (ATS) panels.
+                            Executed major mechanical overhauls, electronic diagnostics, and auxiliary generator servicing for high-speed passenger marine vessels.
                         </p>
                         <div class="bg-slate-950/70 p-4 rounded-xl border border-slate-800/80 space-y-2">
-                            <h5 class="text-xs font-bold text-indigo-400 uppercase tracking-wider">Key Deliverables:</h5>
+                            <h5 class="text-xs font-bold text-amber-400 uppercase tracking-wider">Key Deliverables:</h5>
                             <ul class="text-xs text-slate-300 space-y-1.5">
-                                <li>• Dual-Generator Synchronization: Commissioned synchronization switchboards for two Cummins QSX-powered generators to enable seamless parallel operation.</li>
-                                <li>• Building Management System Load-Sharing Integration: Integrated automated load-sharing controls into the Building Management System to balance demand across both units.</li>
-                                <li>• PCC Calibration &amp; Diagnostics: Performed power command (PCC) control parameter tuning using InPower to optimize engine response under fluctuating loads.</li>
+                                <li>• Major Engine Rebuilds: Performed top-end and full engine overhauls on Cummins KTA, QSK, and 6BTA marine auxiliary units strictly to OEM tolerances.</li>
+                                <li>• Electronic Governor &amp; ECU Calibration: Used Cummins INSITE to diagnose injector trim codes, boost pressure anomalies, and electronic governor stability under marine load.</li>
+                                <li>• Cooling &amp; Safety Interlocks: Overhauled seawater heat exchangers, raw-water pumps, and marine emergency shutdown alarm circuits prior to sea trials.</li>
                             </ul>
                         </div>
                     </div>
@@ -1104,19 +1106,62 @@
                     <!-- Add / Upload Media Segment -->
                     <div class="mt-5 pt-4 border-t border-slate-800/80 space-y-3">
                         <div class="flex items-center justify-between">
-                            <span class="text-xs font-bold text-indigo-400 uppercase tracking-wider flex items-center gap-1.5">
+                            <span class="text-xs font-bold text-amber-400 uppercase tracking-wider flex items-center gap-1.5">
                                 <i class="fa-solid fa-photo-film"></i> Site Media (<span class="photo-count">0</span>)
                             </span>
                             <div class="upload-controls">
-                                <label class="cursor-pointer inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-indigo-500/15 hover:bg-indigo-500/25 text-indigo-300 border border-indigo-500/30 transition">
+                                <label class="cursor-pointer inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 transition">
                                     <i class="fa-solid fa-cloud-arrow-up"></i>
                                     <span class="upload-btn-text">Add Media</span>
-                                    <input type="file" accept="image/*,video/*" multiple class="hidden project-photo-input" onchange="handlePhotoUpload(event, 'proj-2')">
+                                    <input type="file" accept="image/*,video/*" multiple class="hidden project-photo-input" onchange="handlePhotoUpload(event, 'proj-5')">
                                 </label>
                             </div>
                         </div>
-                        <div class="upload-controls upload-dropzone rounded-xl border border-dashed border-slate-700/90 bg-slate-950/50 px-3 py-2.5 text-center text-[11px] text-slate-400 transition" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, 'proj-2')">
-                            Drag &amp; drop site photos or videos here, or click <strong class="text-indigo-300">Add Media</strong>
+                        <div class="upload-controls upload-dropzone rounded-xl border border-dashed border-slate-700/90 bg-slate-950/50 px-3 py-2.5 text-center text-[11px] text-slate-400 transition" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, 'proj-5')">
+                            Drag &amp; drop site photos or videos here, or click <strong class="text-amber-300">Add Media</strong>
+                        </div>
+                        <div class="project-photo-gallery grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="project-card bg-gradient-to-br from-slate-900 to-[#0e1628] border border-slate-800 rounded-2xl p-6 card-glow flex flex-col justify-between" data-project-id="proj-8" data-project-title="Reach Stacker & Konecranes Engines Troubleshooting & Repair">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-bold text-teal-300 bg-teal-500/15 px-3 py-1 rounded-full border border-teal-500/30">Ports &amp; Container Terminals</span>
+                            <i class="fa-solid fa-truck-ramp-box text-teal-400 text-xl project-icon-float"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Reach Stacker &amp; Konecranes Engines Troubleshooting &amp; Repair</h3>
+                        <p class="text-xs text-slate-400 mb-4"><i class="fa-solid fa-location-dot me-1 text-teal-400"></i> Port Container Terminals</p>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                            Performed heavy-duty diesel engine diagnostics, fault troubleshooting, and mechanical/electronic repairs on Cummins QSM11 and QSB6.7 engines powering container reach stackers, Konecranes forklifts, and port cargo-handling equipment.
+                        </p>
+                        <div class="bg-slate-950/70 p-4 rounded-xl border border-slate-800/80 space-y-2">
+                            <h5 class="text-xs font-bold text-teal-400 uppercase tracking-wider">Key Deliverables:</h5>
+                            <ul class="text-xs text-slate-300 space-y-1.5">
+                                <li>• ECU &amp; OBD Fault Troubleshooting: Utilized Cummins INSITE and OEM diagnostic interfaces on QSM11 and QSB6.7 platforms to pinpoint fuel-rail pressure faults, turbocharger boost anomalies, and load-sensing torque derates during heavy container and forklift lifts.</li>
+                                <li>• Mechanical &amp; Component Repairs: Diagnosed and repaired Cummins QSM11 and QSB6.7 engines powering reach stackers and Konecranes forklifts, resolving injector, cooling, aftertreatment, and cylinder-head failures.</li>
+                                <li>• Sensor &amp; Wiring Harness Restoration: Repaired heat- and vibration-damaged engine wiring harnesses and restored CAN-bus communication links between the engine ECM and hydraulic/transmission controllers.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Add / Upload Media Segment -->
+                    <div class="mt-5 pt-4 border-t border-slate-800/80 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-teal-400 uppercase tracking-wider flex items-center gap-1.5">
+                                <i class="fa-solid fa-photo-film"></i> Site Media (<span class="photo-count">0</span>)
+                            </span>
+                            <div class="upload-controls">
+                                <label class="cursor-pointer inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-teal-500/15 hover:bg-teal-500/25 text-teal-300 border border-teal-500/30 transition">
+                                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                                    <span class="upload-btn-text">Add Media</span>
+                                    <input type="file" accept="image/*,video/*" multiple class="hidden project-photo-input" onchange="handlePhotoUpload(event, 'proj-8')">
+                                </label>
+                            </div>
+                        </div>
+                        <div class="upload-controls upload-dropzone rounded-xl border border-dashed border-slate-700/90 bg-slate-950/50 px-3 py-2.5 text-center text-[11px] text-slate-400 transition" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, 'proj-8')">
+                            Drag &amp; drop site photos or videos here, or click <strong class="text-teal-300">Add Media</strong>
                         </div>
                         <div class="project-photo-gallery grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
                     </div>
@@ -1165,92 +1210,6 @@
                     </div>
                 </div>
 
-                <!-- Project 4 -->
-                <div class="project-card bg-gradient-to-br from-slate-900 to-[#0e1628] border border-slate-800 rounded-2xl p-6 card-glow flex flex-col justify-between" data-project-id="proj-4" data-project-title="Telecom Tower Sites">
-                    <div>
-                        <div class="flex justify-between items-start mb-3">
-                            <span class="text-xs font-bold text-emerald-300 bg-emerald-500/15 px-3 py-1 rounded-full border border-emerald-500/30">Telecommunications</span>
-                            <i class="fa-solid fa-tower-cell text-emerald-400 text-xl project-icon-pulse"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Telecom Tower Sites</h3>
-                        <p class="text-xs text-slate-400 mb-4"><i class="fa-solid fa-location-dot me-1 text-emerald-400"></i> National Telecom Towers &amp; Remote Assets</p>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Maintained high-uptime remote generator units for telecommunication towers to guarantee continuous mobile network availability.
-                        </p>
-                        <div class="bg-slate-950/70 p-4 rounded-xl border border-slate-800/80 space-y-2">
-                            <h5 class="text-xs font-bold text-emerald-400 uppercase tracking-wider">Key Deliverables:</h5>
-                            <ul class="text-xs text-slate-300 space-y-1.5">
-                                <li>• Automated Start/Stop &amp; ATS Logic: Configured and calibrated ComAp InteliATS2 and Deep Sea Electronics (DSE) controllers for remote auto-start and mains-failure transfer.</li>
-                                <li>• Electrical &amp; Sensor Overhaul: Rebuilt damaged engine wiring harnesses and replaced magnetic pickups (MPU), oil pressure senders, and coolant temperature sensors.</li>
-                                <li>• Preventive Fleet Reliability: Executed scheduled preventive maintenance and fuel-system servicing across remote off-grid sites to eliminate network downtime.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Add / Upload Media Segment -->
-                    <div class="mt-5 pt-4 border-t border-slate-800/80 space-y-3">
-                        <div class="flex items-center justify-between">
-                            <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
-                                <i class="fa-solid fa-photo-film"></i> Site Media (<span class="photo-count">0</span>)
-                            </span>
-                            <div class="upload-controls">
-                                <label class="cursor-pointer inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 transition">
-                                    <i class="fa-solid fa-cloud-arrow-up"></i>
-                                    <span class="upload-btn-text">Add Media</span>
-                                    <input type="file" accept="image/*,video/*" multiple class="hidden project-photo-input" onchange="handlePhotoUpload(event, 'proj-4')">
-                                </label>
-                            </div>
-                        </div>
-                        <div class="upload-controls upload-dropzone rounded-xl border border-dashed border-slate-700/90 bg-slate-950/50 px-3 py-2.5 text-center text-[11px] text-slate-400 transition" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, 'proj-4')">
-                            Drag &amp; drop site photos or videos here, or click <strong class="text-emerald-300">Add Media</strong>
-                        </div>
-                        <div class="project-photo-gallery grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
-                    </div>
-                </div>
-
-                <!-- Project 5 -->
-                <div class="project-card bg-gradient-to-br from-slate-900 to-[#0e1628] border border-slate-800 rounded-2xl p-6 card-glow flex flex-col justify-between" data-project-id="proj-5" data-project-title="Marine Vessel Auxiliary & Overhaul">
-                    <div>
-                        <div class="flex justify-between items-start mb-3">
-                            <span class="text-xs font-bold text-amber-300 bg-amber-500/15 px-3 py-1 rounded-full border border-amber-500/30">Marine Propulsion &amp; Auxiliary</span>
-                            <i class="fa-solid fa-ship text-amber-400 text-xl project-icon-float"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Marine Vessel Auxiliary &amp; Overhaul</h3>
-                        <p class="text-xs text-slate-400 mb-4"><i class="fa-solid fa-location-dot me-1 text-amber-400"></i> Dar es Salaam &amp; Zanzibar Maritime Operations</p>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                            Executed major mechanical overhauls, electronic diagnostics, and auxiliary generator servicing for high-speed passenger marine vessels.
-                        </p>
-                        <div class="bg-slate-950/70 p-4 rounded-xl border border-slate-800/80 space-y-2">
-                            <h5 class="text-xs font-bold text-amber-400 uppercase tracking-wider">Key Deliverables:</h5>
-                            <ul class="text-xs text-slate-300 space-y-1.5">
-                                <li>• Major Engine Rebuilds: Performed top-end and full engine overhauls on Cummins KTA, QSK, and 6BTA marine auxiliary units strictly to OEM tolerances.</li>
-                                <li>• Electronic Governor &amp; ECU Calibration: Used Cummins INSITE to diagnose injector trim codes, boost pressure anomalies, and electronic governor stability under marine load.</li>
-                                <li>• Cooling &amp; Safety Interlocks: Overhauled seawater heat exchangers, raw-water pumps, and marine emergency shutdown alarm circuits prior to sea trials.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Add / Upload Media Segment -->
-                    <div class="mt-5 pt-4 border-t border-slate-800/80 space-y-3">
-                        <div class="flex items-center justify-between">
-                            <span class="text-xs font-bold text-amber-400 uppercase tracking-wider flex items-center gap-1.5">
-                                <i class="fa-solid fa-photo-film"></i> Site Media (<span class="photo-count">0</span>)
-                            </span>
-                            <div class="upload-controls">
-                                <label class="cursor-pointer inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 transition">
-                                    <i class="fa-solid fa-cloud-arrow-up"></i>
-                                    <span class="upload-btn-text">Add Media</span>
-                                    <input type="file" accept="image/*,video/*" multiple class="hidden project-photo-input" onchange="handlePhotoUpload(event, 'proj-5')">
-                                </label>
-                            </div>
-                        </div>
-                        <div class="upload-controls upload-dropzone rounded-xl border border-dashed border-slate-700/90 bg-slate-950/50 px-3 py-2.5 text-center text-[11px] text-slate-400 transition" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, 'proj-5')">
-                            Drag &amp; drop site photos or videos here, or click <strong class="text-amber-300">Add Media</strong>
-                        </div>
-                        <div class="project-photo-gallery grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
-                    </div>
-                </div>
-
                 <!-- Project 6 -->
                 <div class="project-card bg-gradient-to-br from-slate-900 to-[#0e1628] border border-slate-800 rounded-2xl p-6 card-glow flex flex-col justify-between" data-project-id="proj-6" data-project-title="Industrial Prime Power Plants (Up to 2000 kVA)">
                     <div>
@@ -1289,6 +1248,135 @@
                         </div>
                         <div class="upload-controls upload-dropzone rounded-xl border border-dashed border-slate-700/90 bg-slate-950/50 px-3 py-2.5 text-center text-[11px] text-slate-400 transition" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, 'proj-6')">
                             Drag &amp; drop site photos or videos here, or click <strong class="text-rose-300">Add Media</strong>
+                        </div>
+                        <div class="project-photo-gallery grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="project-card bg-gradient-to-br from-slate-900 to-[#0e1628] border border-slate-800 rounded-2xl p-6 card-glow flex flex-col justify-between" data-project-id="proj-7" data-project-title="Mining & Quarry Off-Grid Power Systems">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-bold text-sky-300 bg-sky-500/15 px-3 py-1 rounded-full border border-sky-500/30">Mining &amp; Remote Power</span>
+                            <i class="fa-solid fa-bolt text-sky-400 text-xl project-icon-pulse"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Mining &amp; Quarry Off-Grid Power Systems</h3>
+                        <p class="text-xs text-slate-400 mb-4"><i class="fa-solid fa-location-dot me-1 text-sky-400"></i> Remote Mining &amp; Aggregate Sites, Tanzania</p>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                            Engineered and maintained continuous-duty prime diesel power plants operating under high-dust, extreme-load off-grid mining conditions.
+                        </p>
+                        <div class="bg-slate-950/70 p-4 rounded-xl border border-slate-800/80 space-y-2">
+                            <h5 class="text-xs font-bold text-sky-400 uppercase tracking-wider">Key Deliverables:</h5>
+                            <ul class="text-xs text-slate-300 space-y-1.5">
+                                <li>• Prime-Power Plant Operations: Commissioned and serviced heavy-duty Cummins QSX and KTA prime-rated generator sets running 24/7 off-grid shifts.</li>
+                                <li>• Harsh-Environment Filtration &amp; Cooling: Upgraded multi-stage air intake pre-cleaners, fuel-water separators, and high-ambient radiator systems to prevent thermal derating.</li>
+                                <li>• Load-Step &amp; Crusher Transient Tuning: Calibrated electronic governors and AVR excitation curves via Cummins InPower to handle heavy inductive crusher motor start-ups.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Add / Upload Media Segment -->
+                    <div class="mt-5 pt-4 border-t border-slate-800/80 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-sky-400 uppercase tracking-wider flex items-center gap-1.5">
+                                <i class="fa-solid fa-photo-film"></i> Site Media (<span class="photo-count">0</span>)
+                            </span>
+                            <div class="upload-controls">
+                                <label class="cursor-pointer inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 border border-sky-500/30 transition">
+                                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                                    <span class="upload-btn-text">Add Media</span>
+                                    <input type="file" accept="image/*,video/*" multiple class="hidden project-photo-input" onchange="handlePhotoUpload(event, 'proj-7')">
+                                </label>
+                            </div>
+                        </div>
+                        <div class="upload-controls upload-dropzone rounded-xl border border-dashed border-slate-700/90 bg-slate-950/50 px-3 py-2.5 text-center text-[11px] text-slate-400 transition" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, 'proj-7')">
+                            Drag &amp; drop site photos or videos here, or click <strong class="text-sky-300">Add Media</strong>
+                        </div>
+                        <div class="project-photo-gallery grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card bg-gradient-to-br from-slate-900 to-[#0e1628] border border-slate-800 rounded-2xl p-6 card-glow flex flex-col justify-between" data-project-id="proj-2" data-project-title="Mwanga Tower Installation">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-bold text-indigo-300 bg-indigo-500/15 px-3 py-1 rounded-full border border-indigo-500/30">Commercial High-Rise</span>
+                            <i class="fa-solid fa-building text-indigo-400 text-xl project-icon-float"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Mwanga Tower Installation</h3>
+                        <p class="text-xs text-slate-400 mb-4"><i class="fa-solid fa-location-dot me-1 text-indigo-400"></i> Mwanga Tower Commercial Complex, Dar es Salaam</p>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                            Installed high-capacity Cummins backup generator systems and integrated heavy-duty Automatic Transfer Switch (ATS) panels.
+                        </p>
+                        <div class="bg-slate-950/70 p-4 rounded-xl border border-slate-800/80 space-y-2">
+                            <h5 class="text-xs font-bold text-indigo-400 uppercase tracking-wider">Key Deliverables:</h5>
+                            <ul class="text-xs text-slate-300 space-y-1.5">
+                                <li>• Dual-Generator Synchronization: Commissioned synchronization switchboards for two Cummins QSX-powered generators to enable seamless parallel operation.</li>
+                                <li>• Building Management System Load-Sharing Integration: Integrated automated load-sharing controls into the Building Management System to balance demand across both units.</li>
+                                <li>• PCC Calibration &amp; Diagnostics: Performed power command (PCC) control parameter tuning using InPower to optimize engine response under fluctuating loads.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Add / Upload Media Segment -->
+                    <div class="mt-5 pt-4 border-t border-slate-800/80 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-indigo-400 uppercase tracking-wider flex items-center gap-1.5">
+                                <i class="fa-solid fa-photo-film"></i> Site Media (<span class="photo-count">0</span>)
+                            </span>
+                            <div class="upload-controls">
+                                <label class="cursor-pointer inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-indigo-500/15 hover:bg-indigo-500/25 text-indigo-300 border border-indigo-500/30 transition">
+                                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                                    <span class="upload-btn-text">Add Media</span>
+                                    <input type="file" accept="image/*,video/*" multiple class="hidden project-photo-input" onchange="handlePhotoUpload(event, 'proj-2')">
+                                </label>
+                            </div>
+                        </div>
+                        <div class="upload-controls upload-dropzone rounded-xl border border-dashed border-slate-700/90 bg-slate-950/50 px-3 py-2.5 text-center text-[11px] text-slate-400 transition" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, 'proj-2')">
+                            Drag &amp; drop site photos or videos here, or click <strong class="text-indigo-300">Add Media</strong>
+                        </div>
+                        <div class="project-photo-gallery grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card bg-gradient-to-br from-slate-900 to-[#0e1628] border border-slate-800 rounded-2xl p-6 card-glow flex flex-col justify-between" data-project-id="proj-4" data-project-title="Telecom Tower Sites">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-bold text-emerald-300 bg-emerald-500/15 px-3 py-1 rounded-full border border-emerald-500/30">Telecommunications</span>
+                            <i class="fa-solid fa-tower-cell text-emerald-400 text-xl project-icon-pulse"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Telecom Tower Sites</h3>
+                        <p class="text-xs text-slate-400 mb-4"><i class="fa-solid fa-location-dot me-1 text-emerald-400"></i> National Telecom Towers &amp; Remote Assets</p>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                            Maintained high-uptime remote generator units for telecommunication towers to guarantee continuous mobile network availability.
+                        </p>
+                        <div class="bg-slate-950/70 p-4 rounded-xl border border-slate-800/80 space-y-2">
+                            <h5 class="text-xs font-bold text-emerald-400 uppercase tracking-wider">Key Deliverables:</h5>
+                            <ul class="text-xs text-slate-300 space-y-1.5">
+                                <li>• Automated Start/Stop &amp; ATS Logic: Configured and calibrated ComAp InteliATS2 and Deep Sea Electronics (DSE) controllers for remote auto-start and mains-failure transfer.</li>
+                                <li>• Electrical &amp; Sensor Overhaul: Rebuilt damaged engine wiring harnesses and replaced magnetic pickups (MPU), oil pressure senders, and coolant temperature sensors.</li>
+                                <li>• Preventive Fleet Reliability: Executed scheduled preventive maintenance and fuel-system servicing across remote off-grid sites to eliminate network downtime.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Add / Upload Media Segment -->
+                    <div class="mt-5 pt-4 border-t border-slate-800/80 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
+                                <i class="fa-solid fa-photo-film"></i> Site Media (<span class="photo-count">0</span>)
+                            </span>
+                            <div class="upload-controls">
+                                <label class="cursor-pointer inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 transition">
+                                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                                    <span class="upload-btn-text">Add Media</span>
+                                    <input type="file" accept="image/*,video/*" multiple class="hidden project-photo-input" onchange="handlePhotoUpload(event, 'proj-4')">
+                                </label>
+                            </div>
+                        </div>
+                        <div class="upload-controls upload-dropzone rounded-xl border border-dashed border-slate-700/90 bg-slate-950/50 px-3 py-2.5 text-center text-[11px] text-slate-400 transition" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, 'proj-4')">
+                            Drag &amp; drop site photos or videos here, or click <strong class="text-emerald-300">Add Media</strong>
                         </div>
                         <div class="project-photo-gallery grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
                     </div>
@@ -1394,7 +1482,7 @@
         const PHOTO_STORAGE_KEY = 'jm_portfolio_project_photos_v1';
         const HIDDEN_CLOUD_PHOTOS_KEY = 'jm_portfolio_hidden_cloud_photos_v1';
         const EDIT_SESSION_KEY = 'jm_portfolio_edit_unlocked_v1';
-        const PROJECT_IDS = ['proj-1', 'proj-2', 'proj-3', 'proj-4', 'proj-5', 'proj-6'];
+        const PROJECT_IDS = ['proj-1', 'proj-2', 'proj-3', 'proj-4', 'proj-5', 'proj-6', 'proj-7', 'proj-8'];
 
         let currentTab = 'resume';
         let projectPhotos = {};
@@ -2361,4 +2449,4 @@
         }
     </script>
 </body>
-</html>
+                        </html>
